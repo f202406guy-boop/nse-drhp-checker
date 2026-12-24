@@ -15,10 +15,6 @@ A tool that reads a draft IPO prospectus (a DRHP) and checks it against SEBI's d
 3. A language model on local hardware reads those passages and answers. A second pass rechecks the doubtful ones.
 4. Every quote is compared with the original text. If it isn't there word for word, it is dropped.
 
-## Result
-
-On a prospectus it had never seen, it got 41 of 43 checks right (95%), up from 81% in an earlier version.
-
 Built with Python, LangGraph, FastAPI and PostgreSQL.
 
 ## Where is the code?
